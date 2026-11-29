@@ -44,7 +44,7 @@ s = "aaabbb"
 print(object.checkword(s))
 
 
-'''
+'''32
 Time Complexity:O(n)
 Space Compelxity:O(1)
 
