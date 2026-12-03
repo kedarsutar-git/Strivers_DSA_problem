@@ -40,7 +40,8 @@ Constraints:
 
 class Solution:
     def applyOperations(self, nums: list[int]) -> list[int]:
-
+        # apply operations on array 
+        
         for i in range(len(nums) - 1):
             if nums[i] == nums[i+1]:
                 nums[i] = nums[i]*2
@@ -49,7 +50,7 @@ class Solution:
             elif nums[i] != nums[i+1]:
                 continue
 
-
+        # Move zeros to end 
         j = 0
         for i in range(len(nums)):
             if nums[i] != 0:
