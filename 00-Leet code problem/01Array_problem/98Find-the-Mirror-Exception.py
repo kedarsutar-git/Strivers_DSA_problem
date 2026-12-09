@@ -44,7 +44,6 @@ It is guaranteed that at most one distinct value in nums is a Mirror Exception.
 class Solution:
     def findMirrorException(self, nums: list[int]) -> int:
 
-
         uniquenums = list(set(nums))
 
         for i in range(len(uniquenums)):
@@ -62,3 +61,4 @@ Time Complexity:O(n)
 Space Complexity:O(1)
 
 '''
+99
