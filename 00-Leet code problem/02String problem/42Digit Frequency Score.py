@@ -37,7 +37,7 @@ Constraints:
 '''
 
 
-class Solution:42
+class Solution:
     def digitFrequencyScore(self, n: int) -> int:
         strnum = str(n)
         frq = {}
