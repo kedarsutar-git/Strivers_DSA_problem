@@ -34,7 +34,6 @@ class Solution:
 
         return True
     
-
 n = 11
 object = Solution()
 print(object.hasAlternatingBits(n))
