@@ -36,8 +36,6 @@ class Solution:
         for word in words:
             string += word
 
-        
-
             if string == s:
                 return True
 
