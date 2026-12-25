@@ -87,3 +87,6 @@ root.right.left = TreeNode(6)
 root.right.right  = TreeNode(7)
 
 print(object.tree_traversal(root))
+
+
+

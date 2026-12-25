@@ -149,3 +149,83 @@ Queue: []
 """
 print(diagram)
 
+
+# using Recursion
+
+class Node:
+    def __init__(self, value):
+        self.data = value
+        self.left = None
+        self.right = None
+
+
+# Store all nodes according to their level
+def levelOrderRec(root, level, levels):
+    if root is None:
+        return []
+
+    # Create storage for this level if needed
+    if len(levels) <= level:
+        levels.append([])
+
+    # Store the current node at its level
+    levels[level].append(root.data)
+
+    # Recursively process left and right subtrees
+    levelOrderRec(root.left, level + 1, levels)
+    levelOrderRec(root.right, level + 1, levels)
+
+
+# Function to perform level order traversal
+def levelOrder(root):
+    levels = []
+    res = []
+
+    levelOrderRec(root, 0, levels)
+
+    # Flatten all levels into a single list
+    for level in levels:
+        for val in level:
+            res.append(val)
+
+    return res
+
+
+# Driver Code
+if __name__ == "__main__":
+    #      5
+    #     / \
+    #   12   13
+    #   /  \    \
+    #  7    14   2
+    # / \  /  \  / \
+    # 17 23 27 3  8  11
+
+    root = Node(5)
+
+    root.left = Node(12)
+    root.right = Node(13)
+
+    root.left.left = Node(7)
+    root.left.right = Node(14)
+
+    root.right.right = Node(2)
+
+    root.left.left.left = Node(17)
+    root.left.left.right = Node(23)
+
+    root.left.right.left = Node(27)
+    root.left.right.right = Node(3)
+
+    root.right.right.left = Node(8)
+    root.right.right.right = Node(11)
+
+    res = levelOrder(root)
+
+    # Print level order traversal
+    for val in res:
+        print(val, end=" ")
+
+
+
+        
