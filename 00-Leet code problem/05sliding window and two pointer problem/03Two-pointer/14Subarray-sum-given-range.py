@@ -50,7 +50,6 @@ class Solution:
             for j in range(1,len(nums)+1):
                 ans.append(sum(nums[i:j]))
 
-        
         sortedans = sorted([x for x in ans if x != 0])
         
         Sum = 0 
