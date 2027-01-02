@@ -23,6 +23,7 @@ Explanation: The number of distinct elements in each subarray goes as follows:
 
 
 '''
+
 class Solution:
     def DistinctNoEachSubarray(self,nums:list[int],k:int) ->list[int]:
         ans = []
